@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Lab tailwind my spotifer</title>
+</head>
+
+<body>
+    <!-- BG -->
+    <div class="bg-slate-300 fixed inset-0 -z-10"></div>
+    <!-- p = padding -->
+    <Div class="min-h-screen w-full">
+
+        <!-- ส่วนหัว -->
+        <div class="flex flex-col items-center">
+            <h1 class="text-2xl m-2">My spotifer</h1>
+            <img class="w-[100px] rounded-full" src="https://picsum.photos/id/50/200/200" alt="">
+
+            <!-- ปุ่ม profile -->
+            <button class="mt-4 bg-slate-500 px-4 py-1.5 rounded-xl">Edit profile</button>
+        </div>
+
+        <!-- Status -->
+
+        <div class="flex justify-around mt-3 ">
+
+            <div class="text-center">
+
+                <p class="text-xl">23</p>
+                <p class="text-xs">Playlist</p>
+            </div>
+
+            <div class="text-center">
+                <p class="text-xl">1500</p>
+                <p class="text-xs">FOLLOWER</p>
+            </div>
+
+            <div class="text-center">
+                <p class="text-xl">2</p>
+                <p class="text-xs">FOLLWING</p>
+            </div>
+
+
+
+        </div>
+
+
+
+        <!-- playlist -->
+
+        <h1 class="text-xl front-bold mt-3">playlists</h1>
+
+        <div class="flex items-center mt-3 mb-3">
+            <img class="w-[40px] rounded-md" src="https://picsum.photos/id/200/200/200" alt="">
+
+            <div class="w-full ml-2">
+                <p>Shazam</p>
+                <p class="text-xs">7like</p>
+            </div>
+            <button class="mr-3">></button>
+        </div>
+
+        <div class="flex items-center mt-3 mb-3">
+            <img class="w-[40px] rounded-md" src="https://picsum.photos/id/210/200/200" alt="">
+            <div class="w-full ml-2">
+                <p>Shazam-2</p>
+                <p class="text-xs">700like</p>
+            </div>
+            <button class="mr-3">></button>
+        </div>
+
+        <div class="flex items-center mt-3 mb-3">
+            <img class="w-[40px] rounded-md" src="https://picsum.photos/id/250/200/200" alt="">
+            <div class="w-full ml-2">
+                <p>Shazam-1</p>
+                <p class="text-xs">88like</p>
+            </div>
+            <button class="mr-3">></button>
+        </div>
+
+        <div>
+
+            <div class="flex items-center mt-3 mb-3">
+
+                <p class="text-2xl front-bold mt-5 ">See all playlist</p>
+            </div>
+
+            <button class=" mr-3">></button>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <hr>
+    <div class=" bg-white flex justify-around mt-2 mb-0 fixed w-full bottom-3">
+
+        <div class="flex flex-col items-center">
+            <i class="fa-solid fa-house-chimney"></i>
+            <p>Home</p>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <p>Search</p>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <i class="fa-brands fa-itunes"></i>
+            <p>Your Libary</p>
+        </div>
+    </div>
+
+
+
+
+</body>
+
+</html>
